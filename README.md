@@ -1,8 +1,21 @@
 # My Portfolio
 
-![version](https://img.shields.io/badge/version-1.0.1-blue.svg) ![license](https://img.shields.io/badge/license-MIT-blue.svg)</a>
+A React application built with Vite and styled with Tailwind CSS.
 
-## 🎏 Live Site: [sudesh-bhat.netlify.app](https://sudesh-bhat.netlify.app/)
+## Getting started
 
-## Description
-> React application It provide insight into my skills, qualification, training and experiences.
+Install dependencies and start the development server:
+
+```sh
+npm install
+npm run dev
+```
+
+## Scripts
+
+- `npm run dev` starts the Vite development server.
+- `npm run build` creates a production build in `dist/`.
+- `npm run preview` serves the production build locally.
+
+Tailwind CSS is integrated through `@tailwindcss/vite`; add utility classes in
+your JSX and import Tailwind in `src/index.css`.

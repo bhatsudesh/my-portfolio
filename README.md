@@ -14,7 +14,7 @@ npm run dev
 ## Scripts
 
 - `npm run dev` starts the Vite development server.
-- `npm run build` creates a production build in `dist/`.
+- `npm run build` creates a production build in `build/`.
 - `npm run preview` serves the production build locally.
 
 Tailwind CSS is integrated through `@tailwindcss/vite`; add utility classes in

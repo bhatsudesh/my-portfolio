@@ -1,15 +1,35 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
-:root {
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+@theme {
+  --breakpoint-*: initial;
+  /* The original's three layouts: phone < 810px <= tablet < 1200px <= desktop */
+  --breakpoint-tablet: 810px;
+  --breakpoint-desktop: 1200px;
+
+  --color-page: #111111;
+  --color-surface: #222222;
+  --color-outline: #333333;
+  --color-icon: #777777;
+  --color-muted: #aaaaaa;
+  --color-light: #eeeeee;
+
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  --font-serif: 'Instrument Serif', serif;
+
+  --animate-pulse-ring: pulse-ring 1.5s ease-out infinite;
+
+  @keyframes pulse-ring {
+    from { transform: scale(1); opacity: 1; }
+    to { transform: scale(6); opacity: 0; }
+  }
 }
 
-body {
-  min-width: 320px;
-  min-height: 100vh;
-  margin: 0;
+@layer base {
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+  body {
+    @apply bg-page font-sans text-base leading-[1.4] text-white antialiased;
+  }
 }
